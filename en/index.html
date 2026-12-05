@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guilherme Neves — Infrastructure &amp; Middleware Specialist</title>
+  <meta name="description" content="Portfolio and resume of Guilherme Neves, IT Infrastructure and Middleware Specialist since 2010. Linux, WebSphere, WebLogic, Kubernetes, automation and observability.">
+  <meta property="og:title" content="Guilherme Neves — Infrastructure &amp; Middleware">
+  <meta property="og:description" content="Over 20 years in IT Infrastructure, focused on Middleware platforms, automation and observability.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://guineves.com.br/en/">
+  <meta property="og:image" content="https://guineves.com.br/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://guineves.com.br/og-image.png">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://guineves.com.br/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://guineves.com.br/">
+  <link rel="alternate" hreflang="en" href="https://guineves.com.br/en/">
+  <link rel="alternate" hreflang="es" href="https://guineves.com.br/es/">
+  <link rel="alternate" hreflang="x-default" href="https://guineves.com.br/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <link rel="alternate" type="application/atom+xml" title="guineves :: blog (RSS/Atom)" href="https://blog.guineves.com.br/feed.xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Guilherme Neves",
+    "jobTitle": "Infrastructure Specialist | Linux | SRE | Automation",
+    "url": "https://guineves.com.br/en/",
+    "image": "https://guineves.com.br/og-image.png",
+    "email": "mailto:gmneves@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Atibaia",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Stefanini Brasil"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "FIAP"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/guimneves",
+      "https://github.com/gmneves",
+      "https://blog.guineves.com.br",
+      "https://www.instagram.com/guineves/",
+      "https://500px.com/p/gmneves?view=photos",
+      "https://www.twitch.tv/guiiiiineves"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Notepad++ Plugins by Guilherme Neves",
+    "itemListElement": [
+      {
+        "@type": "SoftwareApplication",
+        "position": 1,
+        "name": "NppRemoveLines",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "softwareRequirements": "Notepad++",
+        "description": "Fast, lightweight C++ plugin for Notepad++ to filter and remove lines from the active document based on selected text.",
+        "url": "https://github.com/gmneves/NppRemoveLines"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "position": 2,
+        "name": "NppExtractLines",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "softwareRequirements": "Notepad++",
+        "description": "Lightweight plugin for Notepad++ that extracts lines containing (or not containing) the selected text into a new tab or clipboard.",
+        "url": "https://github.com/gmneves/NppExtractLines"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "position": 3,
+        "name": "NppShellCheck",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "softwareRequirements": "Notepad++",
+        "description": "Native C++ plugin integrating ShellCheck into Notepad++ with a dockable panel, live background mode, and diagnostic squiggles.",
+        "url": "https://github.com/gmneves/NppShellCheck"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐧</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <script>
+    (function() {
+      function getTheme() {
+        const match = document.cookie.match(/(^|;)\s*site_theme=([^;]+)/);
+        if (match) return match[2];
+        try { return localStorage.getItem('theme'); } catch(e) {}
+        return null;
+      }
+      if (getTheme() === 'light') {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="top">
+    <a href="#top" class="logo" id="nav-logo">[guineves <span class="accent">~</span>]#<span class="cursor">_</span></a>
+    <nav>
+      <a href="#whoami" id="nav-whoami">About</a>
+      <a href="#skills" id="nav-skills">Skills</a>
+      <a href="#work" id="nav-work">Experience</a>
+      <a href="#certs" id="nav-certs">Education &amp; Certs</a>
+      <a href="#contact" id="nav-contact">Contact</a>
+      <a href="/canivete/" id="nav-canivete">🛠️ Toolkit</a>
+      <a href="/cheatsheets/" id="nav-cheatsheets">📌 Cheat Sheets</a>
+      <a href="https://blog.guineves.com.br" id="nav-blog">Blog ↗</a>
+      <div class="lang-switch no-print" aria-label="Language">
+        <a href="/" lang="pt-BR" hreflang="pt-BR" title="Português">PT</a>
+        <a href="/en/" class="active" lang="en" hreflang="en" title="English">EN</a>
+        <a href="/es/" lang="es" hreflang="es" title="Español">ES</a>
+      </div>
+      <button type="button" class="theme-toggle" id="theme-btn" aria-label="Toggle theme">
+        <span class="theme-icon">☀️</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <p class="prompt">root@guineves:~# <span id="typed"></span><span class="cursor">▋</span></p>
+        <h1>Guilherme <span class="grad">Neves</span></h1>
+        <p class="role">Infrastructure Specialist | Linux | SRE | Automation</p>
+        <p class="lead">Working in IT Infrastructure since 2000, focused on Middleware platforms since 2010. From open-source stacks to enterprise platforms, always with a cup of coffee ☕ nearby.</p>
+        <div class="hero-meta">
+          <span>📍 Atibaia, SP · Brazil</span>
+          <span>🏢 Stefanini</span>
+          <span>🎓 FIAP</span>
+        </div>
+        <p class="print-contacts" aria-hidden="true">Atibaia, SP, Brazil · gmneves@gmail.com · linkedin.com/in/guimneves · guineves.com.br/en/</p>
+        <div class="cta">
+          <a class="btn primary" id="cta-linkedin" href="https://www.linkedin.com/in/guimneves" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="btn" id="cta-email" href="mailto:gmneves@gmail.com">gmneves@gmail.com</a>
+          <button type="button" class="btn" id="cta-print" onclick="window.print()">Download CV (PDF)</button>
+        </div>
+      </div>
+      <div class="terminal reveal" aria-label="Terminal-style summary">
+        <div class="term-bar"><i></i><i></i><i></i><span>bash — guineves</span></div>
+        <pre><span class="c">$</span> cat /etc/guineves-release
+<span class="k">NAME</span>="Guilherme Neves"
+<span class="k">BORN</span>=1984 <span class="m"># São Paulo, Brazil</span>
+<span class="k">IT_SINCE</span>=2000
+<span class="k">MIDDLEWARE_SINCE</span>=2010
+<span class="k">LINUX_USER_SINCE</span>="age 13"
+<span class="k">LANGS</span>="pt-BR, en (professional), es (basic)"
+<span class="k">MOTTO</span>="Don't worry, be happy"
+
+<span class="c">$</span> uptime
+ <span class="s" id="uptime">25+ years in infrastructure</span>, load average: ☕ ☕ ☕</pre>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div><strong data-count="25">0</strong><span>+ years in IT</span></div>
+      <div><strong data-count="15">0</strong><span>+ years in Middleware</span></div>
+      <div><strong data-count="5">0</strong><span>companies</span></div>
+      <div><strong data-count="50">0</strong><span>+ technologies</span></div>
+    </section>
+
+    <!-- WHOAMI -->
+    <section id="whoami" class="section">
+      <h2 class="reveal"><span class="hash">#</span> About me</h2>
+      <div class="about reveal">
+        <div class="card glass">
+          <p>Hi, my name is <strong>Guilherme Neves</strong> and it’s a pleasure to meet you!</p>
+          <p>Born in São Paulo in 1984, I have been working in <strong>IT Infrastructure</strong> since 2000, focusing primarily on <strong>Middleware platforms</strong> since 2010.</p>
+          <p>Since my teenage years, my involvement with <strong>Linux</strong> systems shaped my passion for technology and led me to build deep expertise in tooling, automation, and optimization of mission-critical environments.</p>
+          <p>Today my focus is delivering resilient, scalable solutions with containers, virtualization, and cloud. My experience spans enterprise platforms like Oracle Fusion Middleware and IBM WebSphere to open-source stacks such as JBoss, Tomcat, and nginx, alongside CI/CD &amp; automation (Jenkins, Ansible, Terraform, GitLab) and observability (Zabbix, Dynatrace, Grafana).</p>
+          <p>One of my core strengths is <strong>quickly absorbing new technologies</strong> and finding practical information to solve complex incidents and day-to-day infrastructure challenges.</p>
+        </div>
+        <div class="card glass passions">
+          <h3>Interests</h3>
+          <ul>
+            <li>☕ A good cup of coffee</li>
+            <li>👨‍💻 Learning new technologies</li>
+            <li>📸 Photography</li>
+            <li>☕ Coffee, again</li>
+            <li>📐 3D Printing</li>
+            <li>👾 Video games <small>(casual, no pro skills 💀)</small></li>
+            <li>📚 Fiction books</li>
+          </ul>
+          <blockquote>“Don’t worry, be happy” <cite>— Bobby McFerrin</cite></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h2 class="reveal"><span class="hash">#</span> Technical Skills</h2>
+      <div class="skills">
+        <article class="skill glass reveal"><h3><span class="ico">🐧 </span>Linux | Unix</h3><p>User since age 13, sysadmin since 15.</p><ul><li>Red Hat</li><li>SUSE</li><li>Debian</li><li>Fedora</li><li>CentOS</li><li>Oracle Linux</li><li>IBM AIX</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">⚙️ </span>Middleware</h3><p>Since 2010, from open-source to enterprise.</p><ul><li>Oracle Fusion Middleware</li><li>WebLogic</li><li>SOA / OSB</li><li>WebCenter</li><li>IBM WebSphere</li><li>JBoss</li><li>Tomcat</li><li>GlassFish</li><li>Node.js</li><li>Spring Boot</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">🌐 </span>WebServer</h3><p>Yes, also Middleware — after all, what isn't?</p><ul><li>Apache HTTPD</li><li>nginx</li><li>IIS</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">📦 </span>Virtualization &amp; Containers</h3><p>Optimizing resource usage and scalability.</p><ul><li>Kubernetes</li><li>Docker</li><li>Docker Swarm</li><li>Podman</li><li>VMware ESXi</li><li>VirtualBox</li><li>Nutanix</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">🤖 </span>Automation &amp; CI/CD</h3><p>Robots, robots, robots.</p><ul><li>Ansible</li><li>Terraform</li><li>Jenkins</li><li>GitLab CI</li><li>Rundeck</li><li>Puppet</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">☁️ </span>Cloud</h3><p>Sometimes with my head in the clouds.</p><ul><li>AWS</li><li>Oracle Cloud Infrastructure</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">📈 </span>Monitoring</h3><p>What the eyes don't see, the budget feels.</p><ul><li>Zabbix</li><li>Grafana</li><li>Dynatrace</li><li>Elastic Stack</li><li>AppDynamics</li><li>Nagios</li><li>Oracle EM</li><li>Introscope</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">💻 </span>Languages</h3><p>The future is code.</p><ul><li>Shell Script</li><li>Python</li><li>PowerShell</li><li>Java</li><li>Batch</li><li>VBA / VBS</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">🪟 </span>Windows</h3><p>Uncle Bill's other operating system.</p><ul><li>Windows Server</li><li>Active Directory</li><li>DNS</li><li>IIS / ASP.NET</li><li class="no-print">Minesweeper 💣</li></ul></article>
+        <article class="skill glass reveal"><h3><span class="ico">📡 </span>File Transfer</h3><p>Looks simple until someone overcomplicates it.</p><ul><li>IBM Sterling B2B</li><li>Connect:Direct</li><li>SFTP</li><li>VCX (Visa Clearing Exchange)</li><li>VISA Edit Package</li></ul></article>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <h2 class="reveal"><span class="hash">#</span> Work Experience</h2>
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="dot"></div>
+          <div class="job glass">
+            <div class="job-top">
+              <header><h3>Stefanini Brasil <small>· client: Orbitall Payments</small></h3><span class="badge now">current</span></header>
+              <p class="period">Oct/2019 – present · São Paulo</p>
+            </div>
+            <p class="title"><strong>Infrastructure Specialist</strong> <span>Mar/2022 – present</span></p>
+            <ul>
+              <li>Technical leadership of the infrastructure team responsible for Orbitall Payments</li>
+              <li>Incident and problem analysis across the company's core production environment</li>
+              <li>Architecture support, solution design, and effort estimation for new projects</li>
+              <li>Security compliance (vulnerability scans, VPN tunnels) and remediation for PCI DSS</li>
+              <li>Migration from VISA Edit Package to VCX (Visa Clearing Exchange)</li>
+              <li>Documentation and knowledge sharing across the engineering team</li>
+            </ul>
+            <p class="title"><strong>Senior Middleware Analyst</strong> <span>Oct/2019 – Feb/2022</span></p>
+            <ul>
+              <li>Responsible for Orbitall's Middleware infrastructure</li>
+              <li>IBM WebSphere, Node.js, Apache HTTPD, Docker, Elastic Stack (ELK), Spring Boot, GitLab</li>
+              <li>IBM Sterling B2B / Control Center and VISA Edit Package</li>
+              <li>Automation scripts and monitoring with Zabbix, Grafana, and Dynatrace</li>
+            </ul>
+            <p class="award"><span class="ico">🏆 </span>Recognized as <strong>#TalentoStefanini2023</strong></p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="dot"></div>
+          <div class="job glass">
+            <div class="job-top">
+              <header><h3>Accenture Brasil</h3></header>
+              <p class="period">Apr/2018 – Sep/2019 · São Paulo</p>
+            </div>
+            <p class="title"><strong>Associate Manager</strong> <span>Apr/2018 – Sep/2019</span></p>
+            <ul>
+              <li>Middleware environment management: Oracle WebLogic, SOA, OSB, and ODI</li>
+              <li>Environment provisioning, cloning, and artifact administration</li>
+              <li>Operations process automation and application troubleshooting support</li>
+              <li>Cloud migration projects to AWS and Oracle Cloud Infrastructure (OCI)</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="dot"></div>
+          <div class="job glass">
+            <div class="job-top">
+              <header><h3>Nextel Brasil</h3></header>
+              <p class="period">Jun/2013 – Apr/2018 · São Paulo</p>
+            </div>
+            <p class="title"><strong>IT Specialist</strong> <span>Dec/2014 – Apr/2018</span></p>
+            <p class="title"><strong>IT Analyst</strong> <span>Jun/2013 – Dec/2014</span></p>
+            <ul>
+              <li>Maintenance and high availability of production and non-production Java environments on Oracle WebLogic Server and Oracle SOA Suite</li>
+              <li>Package deployments, patching, and production incident root-cause analysis</li>
+              <li>Provisioning production-mirrored non-prod environments and corporate monitoring</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="dot"></div>
+          <div class="job glass">
+            <div class="job-top">
+              <header><h3>Grupo Ultra</h3></header>
+              <p class="period">May/2010 – Jun/2013 · São Paulo</p>
+            </div>
+            <p class="title"><strong>Support Analyst — Application Architecture</strong> <span>May/2010 – Jun/2013</span></p>
+            <ul>
+              <li>Installation and administration of Oracle SOA Suite, WebCenter, OBIEE, and WebLogic</li>
+              <li>WebLogic implementation during JD Edwards migration (Ipiranga)</li>
+              <li>Infrastructure for Web and Client/Server applications; staging and production deploys</li>
+              <li>Diagnosis and resolution of infrastructure-related application issues</li>
+            </ul>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="dot"></div>
+          <div class="job glass">
+            <div class="job-top">
+              <header><h3>FIAP</h3></header>
+              <p class="period">Sep/2000 – May/2010 · São Paulo</p>
+            </div>
+            <p class="title"><strong>IT Support Analyst</strong> <span>Sep/2000 – May/2010</span></p>
+            <ul>
+              <li>Mail servers, web servers, databases (Oracle, MS SQL Server), firewalls, and content filtering</li>
+              <li>Academic labs with WebLogic, WebSphere, MQ Series, JBoss, MySQL, Postgres, Hyperion, SAP</li>
+              <li>Physical and logical networking (Cisco, Enterasys): cabling, security, and availability</li>
+              <li>Backups, security patching, and log analysis for vulnerability remediation</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- CERTS & EDUCATION -->
+    <section id="certs" class="section">
+      <h2 class="reveal"><span class="hash">#</span> Certifications &amp; Education</h2>
+      <div class="certs">
+        <a class="cert glass reveal" id="cert-gitlab" href="https://cursos.alura.com.br/certificate/245a87ee-1cd7-4f7b-83ac-4683e655eb00" target="_blank" rel="noopener"><span>Alura · 2022</span><h3>GitLab CI &amp; Docker: Continuous Delivery Pipeline</h3><em>view credential ↗</em></a>
+        <a class="cert glass reveal" id="cert-ec2" href="https://cursos.alura.com.br/certificate/8eed94fd-2594-480d-b2b0-43a0ed22705e" target="_blank" rel="noopener"><span>Alura · 2022</span><h3>Amazon EC2 Deployment: High Availability &amp; Scalability</h3><em>view credential ↗</em></a>
+        <a class="cert glass reveal" id="cert-swarm" href="https://cursos.alura.com.br/certificate/92d0d25c-92bf-4341-bbdf-61eb7573510d" target="_blank" rel="noopener"><span>Alura · 2022</span><h3>Docker Swarm: Container Orchestrator</h3><em>view credential ↗</em></a>
+        <a class="cert glass reveal" id="cert-terraform" href="https://cursos.alura.com.br/certificate/efda7989-e34b-4628-982b-2e6779c48c8e" target="_blank" rel="noopener"><span>Alura · 2022</span><h3>Terraform: Automate Cloud Infrastructure</h3><em>view credential ↗</em></a>
+      </div>
+      <div class="courses glass reveal">
+        <h3>Courses</h3>
+        <ul>
+          <li>DevSecOps <span>@ 4Linux</span></li>
+          <li>Linux Server Security <span>@ 4Linux</span></li>
+          <li>Network Security Analysis &amp; Testing <span>@ 4Linux</span></li>
+          <li>Oracle SOA Suite 11g: Administration <span>@ En-Sof</span></li>
+          <li>Oracle SOA Suite 11g: Essential Concepts <span>@ En-Sof</span></li>
+          <li>Oracle WebLogic 9/10 <span>@ En-Sof</span></li>
+        </ul>
+        <h3>Education</h3>
+        <ul><li>FIAP — B.Sc. in Information Systems <span>2003 – 2006</span></li></ul>
+        <h3>Languages</h3>
+        <ul><li>Portuguese <span>native</span></li><li>English <span>professional</span></li><li>Spanish <span>basic</span></li></ul>
+      </div>
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section id="recs" class="section">
+      <h2 class="reveal"><span class="hash">#</span> Recommendations</h2>
+      <div class="recs">
+        <figure class="glass reveal">
+          <blockquote>“Extremely technically capable professional with an excellent teamwork profile and readiness to tackle challenges. Fast learning curve, able to master new technologies quickly. In every project we worked on together, his contribution was essential and added great value to the final result.”</blockquote>
+          <figcaption>— Michel S. B.</figcaption>
+        </figure>
+        <figure class="glass reveal">
+          <blockquote>“Great professional with an outstanding teamwork mindset. Responsible for implementing WebLogic in the JD Edwards migration project at Ipiranga, showing strong aptitude for finding solutions and improving the environment.”</blockquote>
+          <figcaption>— Sergio B. O.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BLOG POSTS (pt-BR) -->
+    <section id="blog" class="section">
+      <div class="section-head reveal">
+        <h2><span class="hash">#</span> Latest Blog Posts <small style="font-size:.65em;color:var(--muted);font-weight:400;">(pt-BR)</small></h2>
+        <a href="https://blog.guineves.com.br" class="more-link">view all on blog.guineves.com.br ↗</a>
+      </div>
+      <div class="blog-grid" id="latest-posts">
+        <a class="post-preview glass reveal" href="https://blog.guineves.com.br/ligando-comandos/">
+          <span class="post-date">30/10/2026 · ⏱️ 3 min · #linux #bash #conectores</span>
+          <h3>Ligando comandos: Redirecionadores e Pipes no Bash</h3>
+          <p>Domine o uso prático de redirecionadores e conectores no Bash: aprenda a trabalhar com &gt;, &gt;&gt;, |, &lt;, &lt;&lt;&lt; e &lt;&lt; para automatizar tarefas.</p>
+          <em>read article (pt-BR) →</em>
+        </a>
+        <a class="post-preview glass reveal" href="https://blog.guineves.com.br/conheca-o-super-xargs/">
+          <span class="post-date">29/10/2026 · ⏱️ 2 min · #linux #bash #xargs</span>
+          <h3>Conheça o super xargs!</h3>
+          <p>Funcionamento básico do comando xargs para transformar a saída padrão de um comando em argumentos para outro.</p>
+          <em>read article (pt-BR) →</em>
+        </a>
+        <a class="post-preview glass reveal" href="https://blog.guineves.com.br/como-testar-conexoes-sem-telnet/">
+          <span class="post-date">18/04/2022 · ⏱️ 2 min · #bash #rede #linux</span>
+          <h3>Como testar conexões sem telnet</h3>
+          <p>Uma alternativa nativa do Bash (/dev/tcp) para testar conexões de rede e portas entre dois pontos sem precisar de telnet, netcat e afins.</p>
+          <em>read article (pt-BR) →</em>
+        </a>
+      </div>
+    </section>
+
+    <!-- EXPERIMENTS / NOTEPAD++ PLUGINS -->
+    <section id="plugins" class="section">
+      <div class="section-head reveal">
+        <h2><span class="hash">#</span> Experiments &amp; Plugins (Notepad++)</h2>
+        <a href="https://github.com/gmneves" target="_blank" rel="noopener" class="more-link">vibecoding experiments on GitHub ↗</a>
+      </div>
+      <div class="blog-grid">
+        <a class="post-preview glass reveal" href="https://github.com/gmneves/NppRemoveLines" target="_blank" rel="noopener">
+          <span class="post-date">C++ · Notepad++ Plugin · vibecoding</span>
+          <h3>NppRemoveLines</h3>
+          <p>Lightweight Notepad++ plugin that filters and removes lines from the active document based on the selected text.</p>
+          <em>view on GitHub ↗</em>
+        </a>
+        <a class="post-preview glass reveal" href="https://github.com/gmneves/NppExtractLines" target="_blank" rel="noopener">
+          <span class="post-date">C++ · Notepad++ Plugin · vibecoding</span>
+          <h3>NppExtractLines</h3>
+          <p>Extracts all lines containing (or not containing) the selected text into a new tab or the clipboard.</p>
+          <em>view on GitHub ↗</em>
+        </a>
+        <a class="post-preview glass reveal" href="https://github.com/gmneves/NppShellCheck" target="_blank" rel="noopener">
+          <span class="post-date">C++ · Notepad++ Plugin · vibecoding</span>
+          <h3>NppShellCheck</h3>
+          <p>Integrates ShellCheck natively into Notepad++ with a dockable panel, live background linting, and inline diagnostic squiggles.</p>
+          <em>view on GitHub ↗</em>
+        </a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <h2 class="reveal"><span class="hash">#</span> Contact</h2>
+      <div class="contacts reveal">
+        <a id="contact-canivete" href="/canivete/">🛠️ Swiss Army Knife</a>
+        <a id="contact-cheatsheets" href="/cheatsheets/">📌 Cheat Sheets</a>
+        <a id="contact-blog" href="https://blog.guineves.com.br">📝 Blog</a>
+        <a id="contact-linkedin" href="https://www.linkedin.com/in/guimneves" target="_blank" rel="noopener">💼 LinkedIn</a>
+        <a id="contact-email" href="mailto:gmneves@gmail.com">✉️ Email</a>
+        <a id="contact-instagram" href="https://www.instagram.com/guineves/" target="_blank" rel="noopener">📷 Instagram</a>
+        <a id="contact-500px" href="https://500px.com/p/gmneves?view=photos" target="_blank" rel="noopener">🖼️ 500px</a>
+        <a id="contact-twitch" href="https://www.twitch.tv/guiiiiineves" target="_blank" rel="noopener">👾 Twitch</a>
+        <a id="contact-spotify" href="https://open.spotify.com/playlist/7sM0lQ7yP690vF8IKozxP3" target="_blank" rel="noopener">🎧 Spotify</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>[guineves ~]# exit <span class="m">— © <span id="year"></span> Guilherme Neves · hosted on GitHub Pages</span></p>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script>window.goatcounter = { path: (p) => location.host + p };</script>
+  <script data-goatcounter="https://guineves.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
